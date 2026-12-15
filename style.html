@@ -1,0 +1,76 @@
+
+@charset "utf-8";
+@import url("img.css");
+
+/* Overall Page Style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding-top: 90px;
+    background-color: #fff5f5;
+    background-image: radial-gradient(#f2b6c1 2px, transparent 2px);
+    background-size: 25px 25px;
+}
+
+/* Headings */
+h1 {
+    color: #d96b80;
+    font-family: "fantasy", "monospace", Roman, Georgia;
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 3px #f7c5cc;
+    border: 3px double #e98b9b;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: #fffafa;
+    box-shadow: 3px 4px 10px rgba(217, 107, 128, 0.15);
+}
+
+/* Navigation Bar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background-color: #e98b9b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    border-bottom: 4px double #f7c5cc;
+    box-shadow: 0 4px 12px rgba(180, 90, 110, 0.15);
+    z-index: 1000;
+    font-family: "fantasy", "monospace", Roman, Georgia;
+}
+
+/* Navigation Links */
+.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+.navbar a:hover {
+    background-color: #f7c5cc;
+    color: #a94f65;
+    transform: translateY(-3px);
+}
+
+/* Image Styling */
+img {
+    border: 4px solid #f7c5cc;
+    border-radius: 18px;
+    padding: 5px;
+    background-color: #fffafa;
+    box-shadow: 3px 4px 10px rgba(217, 107, 128, 0.15);
+}
